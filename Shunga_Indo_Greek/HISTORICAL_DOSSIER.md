@@ -1,0 +1,50 @@
+# The Shunga–Indo-Greek Wars
+## How to read the atlas
+
+The strongest evidence for this story clusters around cities, rivers, inscriptions and coin series. The political areas are editorial reconstructions drawn around those anchors. No surviving evidence fixes a continuous boundary between the two powers. The maps compare successive regional situations over several centuries. A campaign against a city is not proof that its attackers governed it.
+
+The two supplied reference maps help identify competing reconstructions. One runs a Shunga frontier as far as Sagala. The other combines political areas, military arrows, reported encounters and embassies. This edition separates those categories, avoids claiming Sagala as a secure early Shunga possession and leaves Pataliputra within the eastern political sphere. “Greece” in the title refers to Hellenistic kingdoms of Central and South Asia. It does not denote an expedition by a unified mainland Greek state.
+
+## Evidence and choices
+
+|Evidence|What the viewer sees|What remains uncertain|
+|---|---|---|
+|Late Mauryan succession|An earlier footprint in light olive, a smaller late focus, then a gold centre at Magadha extending towards Vidisha|The earlier envelope is deliberately selective. Ashoka's administration cannot be mapped intact onto Brihadratha’s last years. Local structures may have survived the coup. [1–3]|
+|Pushyamitra, Agnimitra and the central region|Pataliputra, Saketa and Vidisha anchor a Ganges–eastern Malwa reconstruction, with a wider hatched area near Mathura and the Narmada|The dated change in area is a visual hypothesis. The evidence cannot discriminate district-level administration, overlordship and influence. Vidarbha is separate. No exact partition is drawn. [1–3]|
+|Diodotus, Euthydemus and Demetrius|A Bactrian centre north of the Hindu Kush. The moving column evokes movement via the Kabul region into Gandhara.|A.K. Narain disputed the scale attributed to Demetrius I and considered a second Demetrius. Other scholarship accepts an Indian campaign by Demetrius I. The film credits successive rulers and leaves the deeper attacks anonymous. The route is indicative. [4–6]|
+|Patanjali’s Mahabhashya, examples on the past tense|Two reported destinations, Saketa in the Ayodhya area and Madhyamika at Nagari near Chittorgarh|The examples give no detailed itinerary, named commander, battle order or secure sequence. The two sword cues denote reports of armed pressure at regional scale. [1, 3]|
+|Yuga Purana, Yavana passage around verses 47–49|A broken line moving east towards the capital, ending short of it|Kusumadhvaja and Pushpapura are associated with Pataliputra. Textual transmission, prophetic genre and event chronology complicate a literal reading. A temporary incursion is possible. No specific siege, conquest or ruler is assigned. [3, 7]|
+|Kalidasa, Malavikagnimitra, Act V|A detached schematic of the sacrificial horse, Vasumitra’s escort, challenge, retreat and recovery|A later drama gives the victory to the Shunga prince. Whether Sindhu means the Indus or a central Indian river is debated. The encounter has no GIS point. Its two sides and horse are symbols. The staging and movement are illustrative. [1, 3]|
+|Menander and his successors|A strong Punjab–Gandhara zone with a lighter envelope and later regional centres. Sagala is associated with Sialkot.|Coin circulation indicates links beyond a mint’s jurisdiction. Uncertain western and eastern claims never become permanent rule over the Gangetic plain. North of the passes the change from Bactrian Greek kings to Yuezhi groups was separate. [4–6]|
+|Milindapanha|A geographical return to Sagala during the dialogue with Nagasena|The Buddhist literary setting preserves a memory of Milinda. It does not provide a contemporary court transcript or establish an exclusive capital for every reign. [8]|
+|Sanchi and Bharhut|A stupa symbol at each site, changing phase notes and a close-up of the Vidisha area|Ashoka's brick core at Sanchi preceded later enlargement and stonework. The elaborate gateways came later still. Bharhut’s carved railings belong broadly to the second and first centuries BCE. Period alone does not establish royal patronage. [9, 10]|
+|Antialcidas, Heliodorus and Bhagabhadra|A letter connects Taxila and Besnagar. A pillar symbol replaces the route.|The dedication identifies Heliodorus of Taxila, Vasudeva and the embassy. The path is a link between endpoints. Bhagabhadra’s Shunga identification is conventional but the inscription does not itself supply the dynasty or prove the timing of a conversion. [2, 11]|
+|Kanvas, Sakas and Indo-Parthians|A forest-green core in Magadha, several northwestern Greek centres, rust at Taxila, then a violet regional zone in the first century CE|The Kanva accession around 73 BCE had its own causes. Saka rulers were already active in some reconstructions before this date. The sequence illustrates growing regional power, not a first arrival after the Kanvas or a single abrupt takeover. Gondophares belongs to the later phase. [2, 12–13]|
+
+## Symbols, scale and limits
+
+- Crown and tower markers distinguish royal centres and major regional seats. Dots locate other towns. Stupas, the pillar and an envelope are cultural symbols. Royal centre status is contextual, especially for Sagala.
+- A solid tint identifies a modelled focus. Transparent diagonal and reverse hatching indicate a proposed wider reach or a contested horizon. The shapes are editable hypotheses. Hatched southern Greek reach aggregates possible early connections and should never be read as one ruler's maximum. Core colours also have uncertain edges.
+- The archive carries no asserted tributary polygons or securely dated temporary occupations. The sources consulted do not support drawing either as a separate administered district. Individual advancing markers indicate transient presence. Neighbouring colour areas indicate regional context and do not fill every gap.
+- Modern Natural Earth waterways and relief give orientation. River courses and delta coastlines have shifted since antiquity. Location dots represent settlement neighbourhoods, not excavated corners. In particular the Besnagar panel uses regional river linework at a local zoom and is unsuitable as an archaeological site plan. The diplomatic endpoints are more reliable than the intermediate path.
+- The northwestern sequence compresses successive dynasties. A separate later western Kshatrapa area is geographic context. The Junagadh inscription of Rudradaman looks back to earlier Mauryan works and the Yavana Tushaspha. Its much later testimony cannot date the campaigns or justify colouring Gujarat as a Shunga or Menander province. [14]
+- The words “greatest” and “who won” belong to the supplied narration. The comparison rests on persistence of regional power and independent succession, not a claim that either state won a single war.
+
+## Reading and evidence register
+
+The list identifies the passages, excerpts, repository summaries and records used. The project includes no scans of copyrighted books.
+
+1. Upinder Singh, [A History of Ancient and Early Medieval India](https://www.pearsoned.co.in/prc/book/upinder-singh-a-history-ancient-early-medieval-india-from-stone-age-12th-century-1e-1/9788131716779), chapter 8, discussion of the Shungas, Patanjali and the Sindhu problem. [Consulted passage](https://apnaorg.com/books/english/history-of-ancient-and-early-medieval-india/history-of-ancient-and-early-medieval-india.pdf#page=833).
+2. IGNOU, [Early State Formation, unit 3](https://www.egyankosh.ac.in/bitstream/123456789/102526/1/Unit-3.pdf#page=2), Shunga territory, Bhagabhadra and the Kanva transition.
+3. [Early Inscriptions of Mathura](https://ignca.gov.in/Asi_data/66430.pdf#page=37), pp. 5–6, notes 15–16. Includes the Mahabhashya examples, references to Kielhorn’s edition, Act V and competing identifications of Sindhu.
+4. A. K. Narain, [The Indo-Greeks, a numismatic and historical study](https://soas-repository.worktribe.com/output/398784), SOAS repository abstract, chapters I–III. Compare [The Greeks of Bactria and India](https://www.cambridge.org/core/books/abs/cambridge-ancient-history/greeks-of-bactria-and-india/71248FEE788CBD38655D5158869B2692).
+5. Encyclopaedia Iranica, [Demetrius](https://www.iranicaonline.org/articles/demetrius/) and [Bactria](https://www.iranicaonline.org/articles/bactria/bactria-i-pre-islamic-period/).
+6. Osmund Bopearachchi, [Indo-Greek Dynasty](https://www.iranicaonline.org/articles/indo-greek-dynasty/), especially bilingual issues, Apollodotus, Menander and the limits of successor chronology.
+7. [Yuga Purana, translation excerpt](https://www.explorehinduheritage.in/public/pdf/Yuga%20Purana/Yuga%20Purana%20of%20V%E1%B9%9Bddha-G%C4%81rg%C4%ABya.pdf#page=6) and [Notes on the Yuga Purana](https://ignca.gov.in/Asi_data/6278.pdf#page=194). Read the passage independently of modern editorial interpolations.
+8. [Milindapanha, opening description of Sagala](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/mil1.html) and [How to read the Milindapanha](https://ebrary.net/254561/sociology/read_milindapanha).
+9. Archaeological Survey of India, [Buddhist Monuments at Sanchi](https://asi.nic.in/pages/WorldHeritageBuddhistMonumentsatSanchi).
+10. Indian Museum, Kolkata, [Bharhut Gallery](https://indianmuseumkolkata.org/gallery/bharhut-gallery/), dated railing records.
+11. [The Yavanas](https://ignca.gov.in/Asi_data/56830.pdf#page=182) and [The Garuda Pillar of Besnagar](https://ignca.gov.in/Asi_data/21831.pdf#page=230), dedication and embassy.
+12. Robert C. Senior, [Indo-Scythian Dynasty](https://www.iranicaonline.org/articles/indo-scythian-dynasty-1/).
+13. Encyclopaedia Iranica, [Gondophares](https://www.iranicaonline.org/articles/gondophares/) and [Gandhara](https://www.iranicaonline.org/articles/gandhara-/).
+14. [Junagadh rock inscription of Rudradaman](https://indike.org/pramana/inp.epigraphy.west.western-ksatrapa.junagadh-rock-inscription-of-rudradaman-the-year-72), retrospective record of Sudarshana lake.

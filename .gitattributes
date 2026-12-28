@@ -1,0 +1,8 @@
+* -text
+*.mp4.part* binary
+*.jpg binary
+*.png binary
+*.tif binary
+*.qgz binary
+*.flac binary
+*.m4a binary

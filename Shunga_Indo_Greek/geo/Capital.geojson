@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "Capital", "accuracy": "Schematic direction only"}, "geometry": {"coordinates": [[77.67, 27.5], [79.4, 27.09], [81.21, 26.92], [82.2, 26.8], [83.23, 26.08], [84.62, 25.77]], "type": "LineString"}}]}

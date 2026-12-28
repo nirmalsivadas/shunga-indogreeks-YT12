@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "Passes", "accuracy": "Schematic direction only"}, "geometry": {"coordinates": [[66.895, 36.76], [68.37, 36.08], [68.9, 35.64], [69.32, 34.96], [69.55, 34.55], [70.45, 34.41], [71.735, 34.155], [72.84, 33.74]], "type": "LineString"}}]}

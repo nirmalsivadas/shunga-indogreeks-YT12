@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "Commerce", "accuracy": "Schematic direction only"}, "geometry": {"coordinates": [[69.32, 34.96], [71.735, 34.155], [72.84, 33.74], [74.54, 32.49], [75.33, 31.02], [77.67, 27.5]], "type": "LineString"}}]}

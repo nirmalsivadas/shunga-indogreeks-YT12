@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "Market", "accuracy": "Schematic direction only"}, "geometry": {"coordinates": [[72.99, 21.7], [74.0, 22.18], [75.78, 23.18], [77.81, 23.525], [81.38, 25.34], [85.17, 25.595]], "type": "LineString"}}]}

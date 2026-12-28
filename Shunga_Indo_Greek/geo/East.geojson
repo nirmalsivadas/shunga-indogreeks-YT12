@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "East", "accuracy": "Schematic direction only"}, "geometry": {"coordinates": [[74.54, 32.49], [75.88, 31.21], [77.05, 29.29], [78.33, 28.52], [80.38, 27.52], [82.2, 26.8]], "type": "LineString"}}]}
