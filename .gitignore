@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+*.aux.xml
+*.qgz~
+*.qgs~
+*.bak
+.env
+*.mp4
+*.zip
